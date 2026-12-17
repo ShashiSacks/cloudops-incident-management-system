@@ -386,9 +386,3 @@ The following screenshots document the CodeZero-assisted development workflow.
 - Real-time incident updates.
 - Advanced analytics and reporting.
 - Production deployment and monitoring.
-
-## Author
-
-**Shashidhar Reddy**
-
-Developed as a MERN stack technical assessment project for the Software Developer Intern position at **Frigga Cloud Labs**.
