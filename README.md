@@ -185,7 +185,7 @@ Create a `.env` file inside the `server` directory:
 ```env
 PORT=5001
 MONGO_URI=mongodb://127.0.0.1:27017/cloudops
-JWT_SECRET=18f6870f357cacdfb78fc8379921a02b3505a826d18922ad535289ae5f87d129
+JWT_SECRET=replace-with-a-long-random-secret
 CLIENT_URL=http://localhost:5173
 NODE_ENV=development
 ```
