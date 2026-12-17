@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+
+.env
+.env.*
+!.env.example
+cookies.txt
+
+client/dist/
+server/dist/
+
+*.log
+npm-debug.log*
+.DS_Store

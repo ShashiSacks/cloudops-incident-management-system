@@ -1,0 +1,135 @@
+
+/* ========================================
+   CLOUDOPS APPLICATION ROOT
+======================================== */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ========================================
+   GLOBAL APPLICATION UTILITIES
+======================================== */
+
+.app-layout {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.dashboard-page {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Prevent content from overflowing its container */
+
+.main-content,
+.main-inner,
+.content-card {
+  min-width: 0;
+}
+
+/* ========================================
+   GLOBAL TRANSITIONS
+======================================== */
+
+button,
+a,
+input,
+select,
+textarea {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* ========================================
+   ACCESSIBLE KEYBOARD FOCUS
+======================================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* ========================================
+   SUCCESS TOAST NOTIFICATION
+======================================== */
+
+.success-message {
+  position: fixed;
+  top: 24px;
+  right: 28px;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  min-width: 300px;
+  max-width: calc(100vw - 32px);
+  padding: 14px 18px;
+
+  color: #15803d;
+  background: #ffffff;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+
+  font-size: 14px;
+  animation: toastSlideIn 0.25s ease-out;
+}
+
+.success-message span {
+  flex: 1;
+}
+
+.success-message button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4px;
+  color: #64748b;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.success-message button:hover {
+  color: #15803d;
+}
+
+/* Toast entrance animation */
+
+@keyframes toastSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+   RESPONSIVE NOTIFICATION
+======================================== */
+
+@media (max-width: 600px) {
+  .success-message {
+    top: 16px;
+    right: 16px;
+    left: 16px;
+    min-width: unset;
+  }
+}
